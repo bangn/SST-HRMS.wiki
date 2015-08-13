@@ -44,7 +44,7 @@ Your `my.cnf` can be put in multiple locations, but the only one that overrides 
 ###XVFB
 If you're on OSX Mountain Lion, you'll need to install XQuartz.
 
-You may need to add the bin directory containing xvfb into your PATH, to do this, add the following to your bash profile vim ~/.bashrc:
+You may need to add the bin directory containing xvfb into your PATH, to do this, add the following to your bash profile `vim ~/.bashrc`:
 
     PATH=$PATH:/opt/X11/bin 
 
@@ -60,4 +60,4 @@ Note: If the rmagick gem is not installing, you may need to create the following
 
 ###Install Firefox
 
-As of this writing, the selenium-driver gem has been updated to support Firefox v20.0
+As of this writing, the selenium-driver gem has been updated to support Firefox v32.0
