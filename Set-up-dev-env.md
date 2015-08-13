@@ -1,5 +1,5 @@
 ###Install XCode command line tools
-xcode-select --install
+    xcode-select --install
 
 ###Setup RVM
 https://rvm.io/rvm/install
