@@ -5,12 +5,15 @@ xcode-select --install
 https://rvm.io/rvm/install
 
 The basic command to install RVM is:
+
     \curl -L https://get.rvm.io | bash -s 
 
 Ensure you have RubyGems v 1.8.25 by running:
+
     rvm rubygems 1.8.25 
 
 Ensure you have Bundler v 1.3.5 by running:
+
     gem install bundler -v 1.3.5 
 
 ###Setup MySQL
