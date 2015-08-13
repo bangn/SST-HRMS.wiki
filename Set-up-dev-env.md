@@ -30,7 +30,11 @@ Ensure you have Bundler v 1.3.5 by running:
 
 ###Put the following into your my.cnf
 
-Your my.cnf can be put in multiple locations, but the only one that overrides a brew-based install of mysql is ~/.my.cnf.
+Your
+    my.cnf 
+can be put in multiple locations, but the only one that overrides a brew-based install of mysql is 
+    ~/.my.cnf.
+
     cat >$HOME/.my.cnf << EOF 
     [mysqld]  
 
