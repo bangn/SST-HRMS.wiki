@@ -30,10 +30,7 @@ Ensure you have Bundler v 1.3.5 by running:
 
 ###Put the following into your my.cnf
 
-Your
-    my.cnf 
-can be put in multiple locations, but the only one that overrides a brew-based install of mysql is 
-    ~/.my.cnf.
+Your my.cnf can be put in multiple locations, but the only one that overrides a brew-based install of mysql is ~/.my.cnf.
 
     cat >$HOME/.my.cnf << EOF 
     [mysqld]  
@@ -48,6 +45,7 @@ can be put in multiple locations, but the only one that overrides a brew-based i
 If you're on OSX Mountain Lion, you'll need to install XQuartz.
 
 You may need to add the bin directory containing xvfb into your PATH, to do this, add the following to your bash profile vim ~/.bashrc:
+
     PATH=$PATH:/opt/X11/bin 
 
 ###install imagemagick
